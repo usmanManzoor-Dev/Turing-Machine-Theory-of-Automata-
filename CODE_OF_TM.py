@@ -1,3 +1,4 @@
+import utils.session
 string = input("Please Enter String: ")
 
 length = len(string) + 2
